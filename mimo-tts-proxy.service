@@ -1,0 +1,13 @@
+[Unit]
+Description=MiMo-V2-TTS Proxy Server
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/vol1/1001/projects/mimo-tts-proxy
+ExecStart=/usr/bin/python3 /vol1/1001/projects/mimo-tts-proxy/mimo_tts_proxy.py --port 9876
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target
